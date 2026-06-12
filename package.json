@@ -1,0 +1,27 @@
+{
+  "name": "huntingtons-kb",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A caring, well-sourced Huntington's disease (HD) knowledge base — educational research synthesis drawn from reputable public sources.",
+  "type": "module",
+  "scripts": {
+    "validate": "tsx scripts/validate.mts",
+    "build:sources": "tsx scripts/build-sources.mts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "huntingtons-disease",
+    "huntington",
+    "htt",
+    "cag-repeat",
+    "knowledge-base",
+    "health",
+    "educational"
+  ],
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
